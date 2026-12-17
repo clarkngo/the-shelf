@@ -1,0 +1,200 @@
+/*
+  ─────────────────────────────────────────────────────────────
+  YOUR FAVORITES LIVE HERE.
+  To add something, copy one { ... } block, paste it at the end
+  of the list, and change the fields. That's it.
+
+  Fields
+    id         short unique name, no spaces (used in the page URL)
+    title      the name shown on the card
+    category   "game" | "tv" | "movie" | "anime"
+    year       release year (number or text like "1996–1998")
+    made_by    studio / developer / creator
+    platform   where you played or watched it (optional)
+    kicker     small text on the generated cover art
+    mark       big text on the generated cover art
+    colors     two colors for the cover gradient
+    cover      OPTIONAL path to your own image, e.g. "images/bof3.jpg"
+               (if set, it replaces the generated art)
+    summary    one or two sentences about what it is
+    highlights a few things that stand out
+    my_take    YOUR words: why you love it. Leave "" to hide it.
+    rating     OPTIONAL number 1–10. Leave null to hide it.
+  ─────────────────────────────────────────────────────────────
+*/
+
+window.FAVORITES = [
+  {
+    id: "breath-of-fire-3",
+    title: "Breath of Fire III",
+    category: "game",
+    year: 1997,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "Breath of Fire",
+    mark: "III",
+    colors: ["#1f6f5c", "#0b2a3a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/4/47/Breath_of_Fire_III_cover.png",
+    summary:
+      "A young boy named Ryu, the last of a hunted dragon clan, grows up across two halves of a story: a childhood adventure and a journey as an adult to find out what happened to his kind.",
+    highlights: [
+      "The jump from childhood to adulthood partway through",
+      "Learning skills by apprenticing under Masters",
+      "Dragon Gene splicing for transformations",
+      "Fishing, the Faerie Village and Peco"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "breath-of-fire-4",
+    title: "Breath of Fire IV",
+    category: "game",
+    year: 2000,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "Breath of Fire",
+    mark: "IV",
+    colors: ["#b24a2a", "#2a1030"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/1/17/BoFIVBox.png",
+    summary:
+      "Two dragons, Ryu and the ancient emperor Fou-Lu, wake into a world split by war, and the story cuts between them as their paths close in on each other.",
+    highlights: [
+      "Dual protagonists, with Fou-Lu's chapters as the darker mirror",
+      "Hand-drawn sprites on 3D backgrounds",
+      "The combo system in battle",
+      "Building up the faerie colony again"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "final-fantasy-7",
+    title: "Final Fantasy VII",
+    category: "game",
+    year: 1997,
+    made_by: "Square",
+    platform: "PlayStation",
+    kicker: "Final Fantasy",
+    mark: "VII",
+    colors: ["#3c6e8f", "#0d1117"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg",
+    summary:
+      "Ex-SOLDIER Cloud Strife signs on with the eco-rebels of AVALANCHE against the Shinra corporation in Midgar, and ends up chasing Sephiroth across the planet.",
+    highlights: [
+      "Midgar and the first disc",
+      "Materia: mix and match abilities on any character",
+      "Nobuo Uematsu's soundtrack, One-Winged Angel above all",
+      "Cloud, Tifa, Aerith, Barret, Red XIII and the rest"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "rurouni-kenshin",
+    title: "Rurouni Kenshin",
+    category: "anime",
+    year: "1996–1998",
+    made_by: "Studio Gallop / Studio Deen, from Nobuhiro Watsuki's manga",
+    platform: "TV anime",
+    kicker: "るろうに剣心",
+    mark: "剣",
+    colors: ["#9b2335", "#1a1a2e"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/cc/Rurouni_Kenshin_28.png",
+    summary:
+      "In early Meiji-era Japan, a legendary assassin from the revolution wanders as Himura Kenshin, carrying a reverse-blade sword and a vow never to kill again.",
+    highlights: [
+      "The reverse-blade sword and what it stands for",
+      "The Kyoto arc against Shishio Makoto",
+      "Kaoru, Sanosuke, Yahiko, Megumi and Saitō",
+      "Trust & Betrayal, the OVA prequel"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "sakura-wars",
+    title: "Sakura Wars",
+    category: "game",
+    year: 1996,
+    made_by: "Sega / Red Company",
+    platform: "Sega Saturn",
+    kicker: "サクラ大戦",
+    mark: "桜",
+    colors: ["#d65a8a", "#2b1640"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/2/21/SW_Sega_Saturn_cover.jpg",
+    summary:
+      "In a steampunk Taishō-era Tokyo, naval officer Ichiro Ogami takes command of the Flower Division, a theater troupe that also pilots steam-powered armor against demons.",
+    highlights: [
+      "Half dating sim, half tactical battles",
+      "Timed dialogue choices that shape your bond with each heroine",
+      "Sakura Shinguji and the rest of the Flower Division",
+      "The theme song Geki! Teikoku Kagekidan"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "shadow-skill",
+    title: "Shadow Skill",
+    category: "anime",
+    year: "1995–1998",
+    made_by: "From Megumu Okada's manga",
+    platform: "OVA & TV anime",
+    kicker: "影技",
+    mark: "影",
+    colors: ["#5a3d8a", "#0e0c18"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/3/38/Shadow_Skill_1.png",
+    summary:
+      "A martial-arts fantasy following Elle Ragu, a top-ranked warrior of the nation of Kuruda, and her adopted younger brother Gau Ban as he trains to follow in her footsteps.",
+    highlights: [
+      "Hard-hitting, technique-driven fights",
+      "The sibling bond between Elle and Gau",
+      "A fantasy world built around fighting arts"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "ninku",
+    title: "Ninku",
+    category: "anime",
+    year: "1995–1996",
+    made_by: "Studio Pierrot, from Kōji Kiriyama's manga",
+    platform: "TV anime",
+    kicker: "忍空",
+    mark: "空",
+    colors: ["#2f8fbf", "#132238"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/07/Ninku_vol._1.png",
+    summary:
+      "Years after a war, Fūsuke, a cheerful kid who is secretly a captain of the disbanded Ninku corps, wanders with his penguin Hiroyuki and gets pulled back into the fight.",
+    highlights: [
+      "Fūsuke's wind-based Ninku techniques",
+      "Hiroyuki the penguin",
+      "Goofy humor that turns serious when it counts"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "gate-keepers",
+    title: "Gate Keepers",
+    category: "anime",
+    year: 2000,
+    made_by: "Gonzo",
+    platform: "TV anime",
+    kicker: "Gate Keepers",
+    mark: "GK",
+    colors: ["#d98b2b", "#1c1630"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/5/5f/Gate_Keepers_vol_1.jpg",
+    summary:
+      "In 1969 Japan, high schooler Shun Ukiya discovers he can open a Gate to supernatural power and joins the secret organization AEGIS to fight alien Invaders.",
+    highlights: [
+      "Retro 1960s setting with a tokusatsu feel",
+      "Each member's Gate gives a different power",
+      "Shun and Ruriko leading the AEGIS team"
+    ],
+    my_take: "",
+    rating: null
+  }
+];
