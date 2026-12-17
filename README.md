@@ -1,6 +1,8 @@
 # The Shelf
 
 A small static site for showing friends the games, TV, movies and anime I love.
+
+**Live site: https://clarkngo.github.io/the-shelf/**
 No build step, no framework: plain HTML, CSS and JavaScript, ready for GitHub Pages.
 
 ## Files
@@ -23,7 +25,11 @@ Open `data.js`, copy one `{ ... }` block, paste it at the end of the list and ed
 - To use a real image instead of the generated cover, drop it in `images/` and set
   `cover: "images/your-file.jpg"`.
 
-Every item gets its own link: `https://<you>.github.io/<repo>/#final-fantasy-7`.
+Every item gets its own link, for example https://clarkngo.github.io/the-shelf/#final-fantasy-7.
+
+To add a song that plays when the cover is clicked in the popup, give the entry
+`music: { title, by, note, youtube: "<video id>" }`. The video id is the part after
+`watch?v=` in a YouTube link, and the video must allow embedding.
 
 ## Preview locally
 

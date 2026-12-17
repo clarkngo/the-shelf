@@ -20,6 +20,9 @@
     highlights a few things that stand out
     my_take    YOUR words: why you love it. Leave "" to hide it.
     rating     OPTIONAL number 1–10. Leave null to hide it.
+    music      OPTIONAL song that plays when you click the cover in the
+               popup: { title, by, note, youtube: "<YouTube video id>" }
+               (the id is the part after watch?v= in the YouTube link)
   ─────────────────────────────────────────────────────────────
 */
 
@@ -44,7 +47,8 @@ window.FAVORITES = [
       "Fishing, the Faerie Village and Peco"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Casually", note: "Overworld theme", youtube: "Pe3Sr4JmMXw" }
   },
   {
     id: "breath-of-fire-4",
@@ -66,7 +70,8 @@ window.FAVORITES = [
       "Building up the faerie colony again"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "It's An Easy Win", note: "Battle theme", youtube: "k1yW9qGqnks" }
   },
   {
     id: "final-fantasy-7",
@@ -88,7 +93,8 @@ window.FAVORITES = [
       "Cloud, Tifa, Aerith, Barret, Red XIII and the rest"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Crazy Motorcycle", note: "Midgar bike chase", youtube: "8FYsl5sQj4I" }
   },
   {
     id: "rurouni-kenshin",
@@ -110,29 +116,31 @@ window.FAVORITES = [
       "Trust & Betrayal, the OVA prequel"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Sobakasu", by: "Judy and Mary", note: "Opening 1", youtube: "YvvlGma6COM" }
   },
   {
     id: "sakura-wars",
     title: "Sakura Wars",
-    category: "game",
-    year: 1996,
-    made_by: "Sega / Red Company",
-    platform: "Sega Saturn",
+    category: "anime",
+    year: 2000,
+    made_by: "Madhouse, from Sega's game series",
+    platform: "TV anime",
     kicker: "サクラ大戦",
     mark: "桜",
     colors: ["#d65a8a", "#2b1640"],
-    cover: "https://upload.wikimedia.org/wikipedia/en/2/21/SW_Sega_Saturn_cover.jpg",
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/0c/SW_SF_complete_DVD.jpeg",
     summary:
-      "In a steampunk Taishō-era Tokyo, naval officer Ichiro Ogami takes command of the Flower Division, a theater troupe that also pilots steam-powered armor against demons.",
+      "In a steampunk Taishō-era Tokyo, Sakura Shinguji arrives in the capital to join the Flower Division, a theater troupe that secretly pilots steam-powered armor against the demons threatening the city.",
     highlights: [
-      "Half dating sim, half tactical battles",
-      "Timed dialogue choices that shape your bond with each heroine",
-      "Sakura Shinguji and the rest of the Flower Division",
-      "The theme song Geki! Teikoku Kagekidan"
+      "Sakura finding her place in the troupe",
+      "Life at the Imperial Theater between battles",
+      "Steam-powered Kobu armor fights",
+      "Kohei Tanaka's score and the Geki! Teikoku Kagekidan opening"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Geki! Teikoku Kagekidan", by: "Chisa Yokoyama & Teikoku Kagekidan", note: "Opening", youtube: "_F8AMZhYxhU" }
   },
   {
     id: "shadow-skill",
@@ -153,7 +161,8 @@ window.FAVORITES = [
       "A fantasy world built around fighting arts"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Born Legend", by: "Kasumi", note: "TV opening", youtube: "sDc-wjzdle4" }
   },
   {
     id: "ninku",
@@ -174,7 +183,8 @@ window.FAVORITES = [
       "Goofy humor that turns serious when it counts"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Kagayaki wa Kimi no Naka ni", by: "Yume Suzuki", note: "Opening", youtube: "8oJZkgkIiFM" }
   },
   {
     id: "gate-keepers",
@@ -195,6 +205,7 @@ window.FAVORITES = [
       "Shun and Ruriko leading the AEGIS team"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Asu no Egao no Tame ni", by: "Yumi Matsuzawa", note: "Opening", youtube: "3diXPdD_TAc" }
   }
 ];
