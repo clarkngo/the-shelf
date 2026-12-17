@@ -15,6 +15,7 @@
   const dialog = $("detail"), detailBody = $("detail-body");
 
   let active = "all";
+  let current = null;
 
   const esc = (s) =>
     String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -63,9 +64,19 @@
   function openDetail(id, push = true) {
     const i = items.find((x) => x.id === id);
     if (!i) return;
+    current = i;
     detailBody.innerHTML = `
       <article class="detail">
-        ${coverHTML(i, false)}
+        <div class="art-col">
+          ${i.music ? `<button class="cover-btn" id="play" aria-pressed="false"
+              aria-label="Play ${esc(i.music.title)}">
+              ${coverHTML(i, false)}
+              <span class="play-pill"><span class="ico" aria-hidden="true">▶</span>
+                <span class="lbl">Play ${esc((i.music.note || "music").toLowerCase())}</span></span>
+            </button>
+            <p class="song"><span class="t">${esc(i.music.title)}</span>${i.music.by ? `<br>${esc(i.music.by)}` : ""}</p>
+            <div class="player" id="player"></div>` : coverHTML(i, false)}
+        </div>
         <div>
           <h2 id="detail-title">${esc(i.title)}</h2>
           <p class="meta">${LABEL[i.category] || ""} · ${esc(i.year)} · ${esc(i.made_by)}${i.platform ? " · " + esc(i.platform) : ""}</p>
@@ -78,6 +89,24 @@
       </article>`;
     if (!dialog.open) dialog.showModal();
     if (push) history.replaceState(null, "", "#" + id);
+  }
+
+  function toggleMusic(btn) {
+    const i = current;
+    const slot = $("player");
+    const playing = btn.getAttribute("aria-pressed") === "true";
+    if (playing) {
+      slot.innerHTML = "";
+    } else {
+      // youtube-nocookie keeps YouTube from setting tracking cookies until you press play
+      slot.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(i.music.youtube)}?autoplay=1&rel=0&playsinline=1"
+        title="${esc(i.music.title)}" allow="autoplay; encrypted-media; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    }
+    btn.setAttribute("aria-pressed", String(!playing));
+    btn.querySelector(".ico").textContent = playing ? "▶" : "■";
+    btn.querySelector(".lbl").textContent = playing
+      ? `Play ${(i.music.note || "music").toLowerCase()}` : "Stop";
   }
 
   function closeDetail() {
@@ -96,9 +125,16 @@
     const card = e.target.closest(".card");
     if (card) openDetail(card.dataset.id);
   });
+  detailBody.addEventListener("click", (e) => {
+    const btn = e.target.closest("#play");
+    if (btn) toggleMusic(btn);
+  });
   $("close").addEventListener("click", closeDetail);
   dialog.addEventListener("click", (e) => { if (e.target === dialog) closeDetail(); });
-  dialog.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+  dialog.addEventListener("close", () => {
+    detailBody.innerHTML = ""; // stops any music that's playing
+    history.replaceState(null, "", location.pathname + location.search);
+  });
 
   $("updated").textContent = new Date(document.lastModified).toLocaleDateString(undefined, {
     year: "numeric", month: "long", day: "numeric"

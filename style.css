@@ -266,3 +266,46 @@ footer {
   font-size: 13px;
   padding: 0 24px 40px;
 }
+
+/* ── Music on the popup cover ─────────── */
+.art-col { display: flex; flex-direction: column; gap: 12px; }
+.cover-btn {
+  all: unset;
+  position: relative;
+  display: block;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.cover-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cover-btn .cover { transition: transform .2s ease, filter .2s ease; }
+.cover-btn:hover .cover { transform: scale(1.015); filter: brightness(1.08); }
+.play-pill {
+  position: absolute;
+  left: 50%; bottom: 14px;
+  transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.62);
+  backdrop-filter: blur(6px);
+  color: var(--ink);
+  font: 600 13px var(--sans);
+  white-space: nowrap;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.15);
+}
+.cover-btn:hover .play-pill, .cover-btn[aria-pressed="true"] .play-pill { background: var(--accent); color: var(--bg); }
+.play-pill .ico { font-size: 11px; }
+.song { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.song .t { color: var(--ink); font-weight: 600; }
+.player:empty { display: none; }
+.player iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 10px;
+}
+@media (max-width: 620px) {
+  .art-col { max-width: 260px; }
+  .detail .art-col .cover { max-width: none; }
+}
