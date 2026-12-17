@@ -48,7 +48,7 @@ window.FAVORITES = [
     ],
     my_take: "",
     rating: null,
-    music: { title: "Casually", note: "Overworld theme", youtube: "Pe3Sr4JmMXw" }
+    music: { title: "To a Distant Place", note: "Overworld theme", youtube: "8O7OY3M0Ftc" }
   },
   {
     id: "breath-of-fire-4",
