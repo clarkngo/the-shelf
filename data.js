@@ -97,6 +97,28 @@ window.FAVORITES = [
     music: { title: "Crazy Motorcycle", note: "Midgar bike chase", youtube: "8FYsl5sQj4I" }
   },
   {
+    id: "rival-schools",
+    title: "Rival Schools: United by Fate",
+    category: "game",
+    year: 1998,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "私立ジャスティス学園",
+    mark: "RS",
+    colors: ["#c8322d", "#141a3a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/cd/Rival_Schools_PS_JP_Cover.jpg",
+    summary:
+      "A 3D fighting game where students from rival high schools team up in pairs to find out who is behind a wave of student kidnappings and attacks on their schools.",
+    highlights: [
+      "Two-on-two teams and flashy Team-Up attacks",
+      "Batsu, Hinata, Kyosuke and the rest of the cast",
+      "Sakura from Street Fighter as a guest",
+      "A second disc full of extra modes on PlayStation"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
@@ -207,5 +229,166 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "Asu no Egao no Tame ni", by: "Yumi Matsuzawa", note: "Opening", youtube: "3diXPdD_TAc" }
+  },
+  {
+    id: "chobits",
+    title: "Chobits",
+    category: "anime",
+    year: 2002,
+    made_by: "Madhouse, from Clamp's manga",
+    platform: "TV anime",
+    kicker: "ちょびっツ",
+    mark: "ち",
+    colors: ["#e7a9b8", "#2a2440"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/0c/Chobits_volume_1_cover.jpg",
+    summary:
+      "Hideki, a country boy cramming for college in Tokyo, finds a discarded persocom, a humanlike computer, in the trash and names her Chi after the only word she can say.",
+    highlights: [
+      "Chi learning words and the world one day at a time",
+      "The mystery of the legendary Chobits",
+      "Sumomo, the tiny mobile persocom",
+      "Clamp's character designs"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Let Me Be with You", by: "Round Table feat. Nino", note: "Opening", youtube: "cDILVWma8Sk" }
+  },
+  {
+    id: "flame-of-recca",
+    title: "Flame of Recca",
+    category: "anime",
+    year: "1997–1998",
+    made_by: "Studio Pierrot, from Nobuyuki Anzai's manga",
+    platform: "TV anime",
+    kicker: "烈火の炎",
+    mark: "炎",
+    colors: ["#e2572b", "#1b0f14"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/b3/Flame_of_Recca_01.png",
+    summary:
+      "Recca Hanabishi, a ninja-obsessed teen who can summon fire from his arms, swears to protect Yanagi, a girl with the power to heal, and gets pulled into a deadly underground fighting tournament.",
+    highlights: [
+      "The eight fire dragons sealed in Recca's arm",
+      "Madōgu, the magic tools everyone fights with",
+      "The Ura Butō Satsujin tournament",
+      "Domon, Fūko, Tokiya and Kaoru on Team Hokage"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Nanka Shiawase", by: "The Oystars", note: "Opening", youtube: "NIerp3beDrs" }
+  },
+  {
+    id: "kekkaishi",
+    title: "Kekkaishi",
+    category: "anime",
+    year: "2006–2008",
+    made_by: "Sunrise, from Yellow Tanabe's manga",
+    platform: "TV anime",
+    kicker: "結界師",
+    mark: "結",
+    colors: ["#3b6fb6", "#0f1424"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/8/83/Kekkaishi_manga_vol._1.png",
+    summary:
+      "Yoshimori Sumimura, a teen who'd rather be baking cakes, spends his nights guarding the grounds of his school from demons with barrier magic, alongside his neighbor and rival heir Tokine Yukimura.",
+    highlights: [
+      "Box barriers used to trap and destroy demons",
+      "Yoshimori and Tokine's rival families",
+      "Madarao and Hakubi, the dog spirits",
+      "Taku Iwasaki's score"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Sha la la: Ayakashi Night", by: "Saeko Ura", note: "Opening", youtube: "xht0MY1Tjnk" }
+  },
+  {
+    id: "gensomaden-saiyuki",
+    title: "Gensomaden Saiyuki",
+    category: "anime",
+    year: "2000–2001",
+    made_by: "Studio Pierrot, from Kazuya Minekura's manga",
+    platform: "TV anime",
+    kicker: "幻想魔伝 最遊記",
+    mark: "遊",
+    colors: ["#b8862b", "#1d1410"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/b6/Saiyuki_DVD_Complete_Collection.jpg",
+    summary:
+      "A loose retelling of Journey to the West: the foul-mouthed monk Genjo Sanzo drags Goku, Gojyo and Hakkai west to stop the experiment reviving the demon king Gyumaoh, which has driven the demons of the land mad.",
+    highlights: [
+      "Sanzo, Goku, Gojyo and Hakkai bickering the whole way",
+      "Hakuryu, the little dragon who turns into their jeep",
+      "Kougaiji's party as the rivals on the road",
+      "Sanzo's gun and his paper fan"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "For Real", by: "Hidenori Tokuyama", note: "Opening", youtube: "VxMxA2N4cqo" }
+  },
+  {
+    id: "vandread",
+    title: "Vandread",
+    category: "anime",
+    year: "2000–2002",
+    made_by: "Gonzo",
+    platform: "TV anime",
+    kicker: "ヴァンドレッド",
+    mark: "V",
+    colors: ["#2b7bbf", "#120f22"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/8/87/Vandread_key_visual.png",
+    summary:
+      "Hibiki, a laborer from an all-male planet, stows away on a warship and ends up stuck with a crew of female pirates from the rival all-female planet, flying home together through a galaxy under attack.",
+    highlights: [
+      "Hibiki's mech combining with Dita's, Meia's or Jura's into a Vandread",
+      "The culture clash between the two planets",
+      "The Nirvana, their patched-together ship",
+      "Two seasons: Vandread and Vandread: The Second Stage"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Trust", by: "Salia", note: "Opening", youtube: "SbzFK3D_QvE" }
+  },
+  {
+    id: "fushigi-yugi",
+    title: "Fushigi Yûgi",
+    category: "anime",
+    year: "1995–1996",
+    made_by: "Studio Pierrot, from Yuu Watase's manga",
+    platform: "TV anime",
+    kicker: "ふしぎ遊戯",
+    mark: "朱",
+    colors: ["#c23b3b", "#1e1020"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/0b/Fushigi_Yugi,_Japanese_Volume_1.jpg",
+    summary:
+      "Schoolgirl Miaka is pulled into an ancient book, The Universe of the Four Gods, where she becomes the Priestess of Suzaku and must gather seven celestial warriors, while her best friend Yui becomes the rival Priestess of Seiryu.",
+    highlights: [
+      "Miaka and Tamahome",
+      "Miaka and Yui turned against each other",
+      "Hotohori, Nuriko, Tasuki, Chichiri and the rest of the Suzaku Seven",
+      "Moving between the book and the real world"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Itooshii Hito no Tame ni", by: "Akemi Satō", note: "Opening", youtube: "PaiTvB9S5Q0" }
+  },
+  {
+    id: "ghost-fighter",
+    title: "Ghost Fighter (Yu Yu Hakusho)",
+    category: "anime",
+    year: "1992–1995",
+    made_by: "Studio Pierrot, from Yoshihiro Togashi's manga",
+    platform: "TV anime, Filipino dub",
+    kicker: "幽☆遊☆白書",
+    mark: "霊",
+    colors: ["#2f9e6a", "#0f1a18"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/b7/YuYu_Hakusho_1.png",
+    summary:
+      "Street-fighting delinquent Eugene (Yusuke Urameshi) dies saving a kid, earns a second chance at life and becomes a Spirit Detective hunting demons. Known in the Philippines as Ghost Fighter.",
+    highlights: [
+      "Eugene's Spirit Gun",
+      "Eugene, Alfred, Dennis and Vincent",
+      "The Dark Tournament",
+      "The Filipino dub's renamed cast"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Hohoemi no Bakudan", by: "Matsuko Mawatari", note: "Ghost Fighter opening", youtube: "b7c_0qwvTi8" }
   }
 ];
