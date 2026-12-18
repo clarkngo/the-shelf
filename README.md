@@ -12,7 +12,7 @@ No build step, no framework: plain HTML, CSS and JavaScript, ready for GitHub Pa
 | `data.js` | **The list.** Edit this to add, remove or change entries. |
 | `index.html` | Page layout |
 | `style.css` | Look and feel |
-| `app.js` | Filters, search and the detail popup |
+| `app.js` | Filters, search, the Grid / Shelf / Crate views and the detail popup |
 | `images/` | Put your own cover images here (optional) |
 
 ## Adding something
@@ -24,6 +24,12 @@ Open `data.js`, copy one `{ ... }` block, paste it at the end of the list and ed
 - Set `rating` to a number from 1 to 10 to show a rating, or leave it as `null`.
 - To use a real image instead of the generated cover, drop it in `images/` and set
   `cover: "images/your-file.jpg"`.
+
+There are three ways to browse, and the site remembers the last one you picked:
+
+- **Grid**: cover art in rows.
+- **Shelf**: book spines on a bookcase, one shelf per category. Swipe along a shelf on a phone.
+- **Crate**: flip through covers like records in a store bin. Swipe sideways or use the arrow keys, and press Listen to play a record's music.
 
 Every item gets its own link, for example https://clarkngo.github.io/the-shelf/#final-fantasy-7.
 
