@@ -116,7 +116,8 @@ window.FAVORITES = [
       "A second disc full of extra modes on PlayStation"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Selecting Students", note: "Character select", youtube: "Wiv6V4ZCOSk" }
   },
   {
     id: "rurouni-kenshin",
@@ -390,5 +391,319 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "Hohoemi no Bakudan", by: "Matsuko Mawatari", note: "Ghost Fighter opening", youtube: "b7c_0qwvTi8" }
+  },
+  {
+    id: "power-stone",
+    title: "Power Stone",
+    category: "anime",
+    year: 1999,
+    made_by: "Studio Pierrot, from Capcom's game",
+    platform: "TV anime",
+    kicker: "パワーストーン",
+    mark: "PS",
+    colors: ["#d9452b", "#1a1430"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/9a/PS_ADV_Films_DVD_cover_V1.jpg",
+    summary:
+      "In the 19th century, the pilot Edward Falcon sets out to find the magical Power Stones and his missing father, with the fate of the world riding on who gathers the stones first.",
+    highlights: [
+      "Power Fusion transformations when a fighter holds the stones",
+      "Falcon, Ryoma and Rouge from Capcom's fighting game",
+      "A globe-trotting 19th-century adventure"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Rise in My Heart", by: "Aya & Chika from D&D", note: "Opening", youtube: "WB_ZU1T57JQ" }
+  },
+  {
+    id: "grander-musashi",
+    title: "Grander Musashi",
+    category: "anime",
+    year: "1997–1998",
+    made_by: "Nippon Animation",
+    platform: "TV anime",
+    kicker: "グランダー武蔵",
+    mark: "武",
+    colors: ["#2f7fb0", "#0c1b28"],
+    cover: null,
+    summary:
+      "Musashi Hokuto, a boy who lives for lure fishing, takes on rival anglers in high-stakes fishing battles while chasing a legendary giant fish called a Grander.",
+    highlights: [
+      "Fishing duels staged like fighting-anime showdowns",
+      "Musashi's lures and casting techniques",
+      "Two seasons: Grander Musashi and Grander Musashi RV"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Chase the Wind", by: "COA", note: "RV opening", youtube: "MTxloDT4jKg" }
+  },
+  {
+    id: "cooking-master-boy",
+    title: "Cooking Master Boy",
+    category: "anime",
+    year: "1997–1998",
+    made_by: "Nippon Animation, from Etsushi Ogawa's manga",
+    platform: "TV anime",
+    kicker: "中華一番!",
+    mark: "中",
+    colors: ["#d23a2a", "#2a120c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/2/27/Ch%C5%ABka_Ichiban%21_japanese_manga_vol_1_cover.jpg",
+    summary:
+      "Mao, a gifted young cook in 19th-century China, travels the country to become a Special Grade Chef, winning over rivals and judges one over-the-top dish at a time.",
+    highlights: [
+      "Cooking battles judged like duels",
+      "Dishes that glow, explode and make judges see visions",
+      "Mao with Mei Li and Shirō on the road"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Sora", by: "Maki Ohguro", note: "Opening 1", youtube: "z3HKox9Ai0Q" }
+  },
+  {
+    id: "youre-under-arrest",
+    title: "You're Under Arrest",
+    category: "anime",
+    year: "1996–1997",
+    made_by: "Studio Deen, from Kōsuke Fujishima's manga",
+    platform: "TV anime",
+    kicker: "逮捕しちゃうぞ",
+    mark: "逮",
+    colors: ["#2a5fb0", "#10162a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/c9/You%27re_Under_Arrest_%28manga%29_vol_1.png",
+    summary:
+      "Natsumi Tsujimoto and Miyuki Kobayakawa are partner traffic officers at Tokyo's Bokuto police station, dealing with speeders, oddballs and each other in a mostly episodic police comedy.",
+    highlights: [
+      "Miyuki's souped-up mini patrol car",
+      "Natsumi's brute strength against Miyuki's driving skill",
+      "The rest of the Bokuto station crew"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Boku de Aru Tame ni", note: "Opening 1", youtube: "zb2j_PQYM6c" }
+  },
+  {
+    id: "ah-my-goddess",
+    title: "Ah! My Goddess",
+    category: "anime",
+    year: 2005,
+    made_by: "AIC, from Kōsuke Fujishima's manga",
+    platform: "TV anime",
+    kicker: "ああっ女神さまっ",
+    mark: "女",
+    colors: ["#5b8fd6", "#161a33"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/5/5c/Oh_My_Goddess_Manga_cover.jpg",
+    summary:
+      "College student Keiichi Morisato dials a wrong number and reaches the Goddess Help Line. The goddess Belldandy appears to grant him one wish, and he wishes she would stay with him forever.",
+    highlights: [
+      "Belldandy and her sisters Urd and Skuld",
+      "Keiichi and the Motor Club",
+      "Gentle romantic comedy with a little divine chaos"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Open Your Mind", by: "Yoko Ishida", note: "Opening", youtube: "TZjCVufmctQ" }
+  },
+  {
+    id: "yaiba",
+    title: "Yaiba",
+    category: "anime",
+    year: "1993–1994",
+    made_by: "Pastel, from Gosho Aoyama's manga",
+    platform: "TV anime",
+    kicker: "剣勇伝説YAIBA",
+    mark: "刃",
+    colors: ["#c9a227", "#1a1712"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/90/Yaiba.jpg",
+    summary:
+      "Yaiba Kurogane, a wild kid raised in the jungle by his samurai father, arrives in Japan and gets pulled into a sword-fighting feud with Onimaru, a rival who turns into a demon with a legendary blade.",
+    highlights: [
+      "Gosho Aoyama's big hit before Detective Conan",
+      "The Raijin and Fūjin swords",
+      "Yaiba against Onimaru",
+      "Goofy energy with real sword fights"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Yūki ga Areba", by: "Kabuki Rocks", note: "Opening", youtube: "0klpVJZiyOI" }
+  },
+  {
+    id: "time-travel-tondekeman",
+    title: "Time Travel Tondekeman",
+    category: "anime",
+    year: "1989–1990",
+    made_by: "Ashi Productions",
+    platform: "TV anime",
+    kicker: "トンデケマン",
+    mark: "時",
+    colors: ["#2fa58f", "#13202a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/6/69/TimeQuestDVDCover.jpg",
+    summary:
+      "Soccer fan Hayato and his friend Yumi visit Dr. Leonard's lab and accidentally switch on Tondekeman, a wisecracking kettle-shaped time machine that flings them centuries into the past.",
+    highlights: [
+      "Tondekeman, the talking kettle",
+      "A different stop in history every episode",
+      "Hayato and Yumi trying to get home"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Yume Mireba Time Machine", by: "Jag-Toy", note: "Opening", youtube: "N_l3rXdL_0g" }
+  },
+  {
+    id: "bubu-chacha",
+    title: "Bubu Chacha",
+    category: "anime",
+    year: 1999,
+    made_by: "Daume",
+    platform: "TV anime",
+    kicker: "ぶぶチャチャ",
+    mark: "ぶ",
+    colors: ["#e8b923", "#2a2210"],
+    cover: null,
+    summary:
+      "When Randy's dog Chacha dies saving him from a car, Chacha's spirit comes back inside a yellow toy car, and the two keep having small adventures around Greenhill Town.",
+    highlights: [
+      "Chacha the talking yellow car",
+      "Randy and his friends growing up a little each episode",
+      "Gentle stories with a lesson at the end"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Bubu Chacha Shikatanai?", by: "Makorin & Pythagoras", note: "Opening", youtube: "p26yH6gs8-U" }
+  },
+  {
+    id: "akazukin-chacha",
+    title: "Akazukin Chacha",
+    category: "anime",
+    year: "1994–1995",
+    made_by: "Studio Gallop, from Min Ayahana's manga",
+    platform: "TV anime",
+    kicker: "赤ずきんチャチャ",
+    mark: "赤",
+    colors: ["#d6405a", "#241226"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/6/68/Akazukin_vol1.jpg",
+    summary:
+      "Chacha, a clumsy apprentice witch in a red hood, lives on Mochi-mochi Mountain with her teacher Seravy, and her spells usually go hilariously wrong until her friends really need them.",
+    highlights: [
+      "Spells that backfire on Japanese wordplay",
+      "Riiya the werewolf boy and Shiine the wizard",
+      "Chacha transforming into the Magical Princess"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Kimi-iro Omoi", note: "Opening", youtube: "nNpBmoUBUHY" }
+  },
+  {
+    id: "voltes-v",
+    title: "Voltes V",
+    category: "anime",
+    year: "1977–1978",
+    made_by: "Nippon Sunrise and Toei",
+    platform: "TV anime",
+    kicker: "超電磁マシーン ボルテスV",
+    mark: "V",
+    colors: ["#2b5fc2", "#1a1020"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/e/ee/Voltus_title.png",
+    summary:
+      "Three brothers and two friends pilot five machines that combine into the giant robot Voltes V to defend Earth from the horned Boazanian Empire, while the brothers search for their lost father.",
+    highlights: [
+      "\"Let's volt in!\" and the five-machine combination",
+      "Prince Heinel and the Boazanian Empire",
+      "The Tenkūken sword and its V-shaped finishing slash",
+      "A big part of growing up in the Philippines"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Voltes V no Uta", by: "Mitsuko Horie, Koorogi '73 & Columbia Yurikago-kai", note: "Opening", youtube: "mr-yL98IlVY" }
+  },
+  {
+    id: "mazinger-z",
+    title: "Mazinger Z",
+    category: "anime",
+    year: "1972–1974",
+    made_by: "Toei Animation, from Go Nagai's manga",
+    platform: "TV anime",
+    kicker: "マジンガーZ",
+    mark: "Z",
+    colors: ["#2d3e8f", "#120f1a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/06/Mazinger_Z_manga_vol_1.png",
+    summary:
+      "Kōji Kabuto inherits Mazinger Z, a giant robot his grandfather built from the super-alloy Japanium, and pilots it against Dr. Hell's army of mechanical beasts.",
+    highlights: [
+      "Rocket Punch and Breast Fire",
+      "Baron Ashura and Dr. Hell",
+      "Sayaka and her robot Aphrodite A",
+      "The show that started the piloted giant robot genre"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Mazinger Z", by: "Ichiro Mizuki", note: "Opening", youtube: "SsRbI5uDGYE" }
+  },
+  {
+    id: "daimos",
+    title: "Daimos",
+    category: "anime",
+    year: "1978–1979",
+    made_by: "Nippon Sunrise and Toei",
+    platform: "TV anime",
+    kicker: "闘将ダイモス",
+    mark: "闘",
+    colors: ["#c4302b", "#14121f"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/e/e0/Daimos_title.png",
+    summary:
+      "Kazuya Ryūzaki pilots Daimos, a giant robot that fights with martial arts, against the Baam aliens who blame Earth for their leader's murder, and falls for Erika, a woman from the enemy side.",
+    highlights: [
+      "Kazuya and Erika, a romance across the war",
+      "A robot that fights with karate",
+      "Richter, Erika's brother and Baam's commander",
+      "The last of Tadao Nagahama's romance robot trilogy"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Tate! Tōshō Daimos", by: "Isao Sasaki", note: "Opening", youtube: "zQgVxUCO4RA" }
+  },
+  {
+    id: "dragon-ball-z",
+    title: "Dragon Ball Z",
+    category: "anime",
+    year: "1989–1996",
+    made_by: "Toei Animation, from Akira Toriyama's manga",
+    platform: "TV anime",
+    kicker: "ドラゴンボールZ",
+    mark: "Z",
+    colors: ["#f08a24", "#1a1230"],
+    cover: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dragon_Ball_Z_logo.svg",
+    summary:
+      "Goku learns he is a Saiyan, an alien warrior, and he, his son Gohan and their friends face ever-stronger threats, from Vegeta and Frieza to Cell and Majin Buu.",
+    highlights: [
+      "Goku going Super Saiyan on Namek",
+      "Vegeta, from villain to rival to ally",
+      "The Cell Games and Gohan's moment",
+      "Episodes-long power-ups and beam clashes"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Cha-La Head-Cha-La", by: "Hironobu Kageyama", note: "Opening", youtube: "qQmTdijhjD4" }
+  },
+  {
+    id: "mighty-morphin-power-rangers",
+    title: "Mighty Morphin Power Rangers",
+    category: "tv",
+    year: "1993–1996",
+    made_by: "Saban Entertainment, adapted from Toei's Super Sentai",
+    platform: "Live-action TV",
+    kicker: "Power Rangers",
+    mark: "MM",
+    colors: ["#d62f2f", "#141422"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/cc/Mighty_Morphin_Power_Rangers_logo.png",
+    summary:
+      "The wise Zordon recruits five teenagers with attitude to become the Power Rangers and defend Angel Grove from the space witch Rita Repulsa and her monsters.",
+    highlights: [
+      "\"It's morphin' time!\"",
+      "Zordon and Alpha 5 in the Command Center",
+      "Tommy, the Green Ranger",
+      "Zords combining into the Megazord"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Go Go Power Rangers", by: "Ron Wasserman", note: "Theme song", youtube: "nHalaFUqnTI" }
   }
 ];
