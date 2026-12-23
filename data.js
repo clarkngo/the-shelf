@@ -20,6 +20,8 @@
     highlights a few things that stand out
     my_take    YOUR words: why you love it. Leave "" to hide it.
     rating     OPTIONAL number 1–10. Leave null to hide it.
+    spine      OPTIONAL short title for the book spine in Shelf view
+               (otherwise the title up to any ":" or "(" is used)
     music      OPTIONAL song that plays when you click the cover in the
                popup: { title, by, note, youtube: "<YouTube video id>" }
                (the id is the part after watch?v= in the YouTube link)
@@ -160,6 +162,274 @@ window.FAVORITES = [
       "Real-time battles",
       "Dozens of different endings",
       "Motoi Sakuraba's score"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "pokemon-yellow",
+    title: "Pokémon Yellow",
+    category: "game",
+    year: 1998,
+    made_by: "Game Freak / Nintendo",
+    platform: "Game Boy",
+    kicker: "Special Pikachu Edition",
+    mark: "Y",
+    colors: ["#f2c21b", "#3b2a06"],
+    cover: null,
+    summary:
+      "A take on Red and Blue that follows the anime: Professor Oak hands you a Pikachu that won't stay in its Poké Ball, and the two of you set out across Kanto to become the Pokémon League champion.",
+    highlights: [
+      "Pikachu walking behind you and reacting when you talk to it",
+      "Jessie, James and Meowth from the anime",
+      "Getting Bulbasaur, Charmander and Squirtle along the way",
+      "Eight gyms and the Elite Four"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "castlevania-sotn",
+    title: "Castlevania: Symphony of the Night",
+    spine: "Symphony of the Night",
+    category: "game",
+    year: 1997,
+    made_by: "Konami",
+    platform: "PlayStation",
+    kicker: "悪魔城ドラキュラX 月下の夜想曲",
+    mark: "月",
+    colors: ["#5a1f2e", "#0e0a14"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/cf/Castlevania_SOTN_PAL.jpg",
+    summary:
+      "Alucard, Dracula's son, wakes when his father's castle rises again and explores it room by room to find out who brought it back.",
+    highlights: [
+      "A huge castle that keeps opening up as you gain new powers",
+      "The inverted castle",
+      "Michiru Yamane's soundtrack and Ayami Kojima's art",
+      "Weapons, spells and familiars to collect"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "castlevania-cotm",
+    title: "Castlevania: Circle of the Moon",
+    spine: "Circle of the Moon",
+    category: "game",
+    year: 2001,
+    made_by: "Konami",
+    platform: "Game Boy Advance",
+    kicker: "Circle of the Moon",
+    mark: "CotM",
+    colors: ["#3a3f8f", "#0c0d1c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/c5/Castlevania_CotM_boxart.jpg",
+    summary:
+      "Vampire hunter Nathan Graves fights his way through Dracula's castle to rescue his mentor Morris Baldwin, with Morris's jealous son Hugh racing him to it.",
+    highlights: [
+      "The Dual Set-Up System: mixing magic cards dropped by enemies",
+      "Hugh Baldwin as Nathan's rival",
+      "A launch game for the Game Boy Advance"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "wario-land",
+    title: "Wario Land: Super Mario Land 3",
+    spine: "Wario Land",
+    category: "game",
+    year: 1994,
+    made_by: "Nintendo",
+    platform: "Game Boy",
+    kicker: "Wario Land",
+    mark: "W",
+    colors: ["#e3b521", "#3a1f4a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/b8/Wario_Land_Super_Mario_Land_3_cover.png",
+    summary:
+      "Fresh from losing Mario's castle, Wario raids Kitchen Island to steal a golden statue of Princess Peach from Captain Syrup's Brown Sugar Pirates, so he can buy a castle of his own.",
+    highlights: [
+      "Wario's shoulder bash",
+      "The Bull, Jet and Dragon hats",
+      "Hunting coins and hidden treasures in every level",
+      "Endings that change with how rich you finish"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "yoshis-island",
+    title: "Super Mario World 2: Yoshi's Island",
+    spine: "Yoshi's Island",
+    category: "game",
+    year: 1995,
+    made_by: "Nintendo",
+    platform: "Super Nintendo",
+    kicker: "ヨッシーアイランド",
+    mark: "YI",
+    colors: ["#5fb84a", "#173016"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/9a/Yoshi%27s_Island_%28Super_Mario_World_2%29_box_art.jpg",
+    summary:
+      "Kamek ambushes the stork delivering newborn twins Mario and Luigi, and Baby Mario falls onto Yoshi's Island. A relay of Yoshis carries him across the island to rescue his brother.",
+    highlights: [
+      "The hand-drawn, crayon-and-pastel look",
+      "Aiming and bouncing eggs off walls",
+      "Racing to catch a crying Baby Mario before Kamek's minions grab him",
+      "Koji Kondo's music"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "balloon-fight",
+    title: "Balloon Fight",
+    category: "game",
+    year: 1985,
+    made_by: "Nintendo",
+    platform: "Famicom",
+    kicker: "バルーンファイト",
+    mark: "BF",
+    colors: ["#2f8fd8", "#0e1a33"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/a/a8/BalloonFightnesboxart.jpg",
+    summary:
+      "Flap through the sky on a pair of balloons and pop the enemies' balloons by landing on them, while keeping clear of the giant fish waiting in the water below.",
+    highlights: [
+      "Balloon Trip, the endless scrolling mode",
+      "Two players at once, helping or popping each other",
+      "The fish that leaps up and swallows you",
+      "Floaty flapping controls that take practice"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "phantasy-star-online",
+    title: "Phantasy Star Online",
+    category: "game",
+    year: 2000,
+    made_by: "Sonic Team / Sega",
+    platform: "Dreamcast",
+    kicker: "ファンタシースターオンライン",
+    mark: "PSO",
+    colors: ["#2a8fb8", "#0c1a2a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/d/d3/Phantasy_Star_Online_cover_art_jp.png",
+    summary:
+      "Colonists from a dying world arrive at the planet Ragol on the ship Pioneer 2, just as the base built by the first colony ship is wiped out by a huge explosion. You go down as a Hunter to find out what happened.",
+    highlights: [
+      "Online co-op on a console, years ahead of its time",
+      "Hunting rare drops and feeding your Mag",
+      "Forest, Caves, Mines and Ruins",
+      "Chatting across languages with Word Select"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "sonic-adventure-2",
+    title: "Sonic Adventure 2",
+    category: "game",
+    year: 2001,
+    made_by: "Sonic Team USA / Sega",
+    platform: "Dreamcast",
+    kicker: "Sonic Adventure",
+    mark: "SA2",
+    colors: ["#2b59c3", "#120d22"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
+    summary:
+      "Dr. Eggman wakes Shadow the Hedgehog, and the story splits in two: Sonic, Tails and Knuckles on the Hero side, Shadow, Eggman and Rouge on the Dark side, until both meet for the final story.",
+    highlights: [
+      "City Escape and the runaway truck",
+      "Sonic against Shadow",
+      "Raising Chao in the Chao Garden",
+      "Hero and Dark stories that tell both sides"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "marvel-vs-capcom",
+    title: "Marvel vs. Capcom: Clash of Super Heroes",
+    spine: "Marvel vs. Capcom",
+    category: "game",
+    year: 1999,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "Clash of Super Heroes",
+    mark: "MvC",
+    colors: ["#c8262b", "#13204a"],
+    cover: null,
+    summary:
+      "Capcom's fighters team up in pairs with Marvel's heroes and villains to stop Onslaught, a giant villain bent on remaking the world.",
+    highlights: [
+      "Two-on-two teams and the Variable Cross",
+      "Mega Man, Strider Hiryu and Morrigan alongside Spider-Man, Wolverine and Venom",
+      "Assist characters from all over Capcom and Marvel",
+      "Onslaught, the screen-filling final boss"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "pocket-fighter",
+    title: "Pocket Fighter",
+    category: "game",
+    year: 1998,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "ポケットファイター",
+    mark: "PF",
+    colors: ["#e0569a", "#2a1438"],
+    cover: null,
+    summary:
+      "Pint-sized versions of Street Fighter and Darkstalkers characters brawl to collect the gems that power up their special moves.",
+    highlights: [
+      "Tiny Ryu, Chun-Li, Sakura, Morrigan, Felicia and friends",
+      "Collecting gems to level up your moves",
+      "Flash Combos that put fighters in silly costumes",
+      "Cameos from all over Capcom's games"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "resident-evil-2",
+    title: "Resident Evil 2",
+    category: "game",
+    year: 1998,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "バイオハザード2",
+    mark: "RE2",
+    colors: ["#8a1c1c", "#120c0c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/4/40/NTSC_Resident_Evil_2_Cover.png",
+    summary:
+      "Rookie cop Leon S. Kennedy and Claire Redfield, searching for her brother, arrive in Raccoon City as zombies overrun it, and have to escape through the police station and the Umbrella lab beneath it.",
+    highlights: [
+      "Two discs, Leon and Claire, each with A and B scenarios",
+      "The Raccoon City police station",
+      "Mr. X stalking you in the B scenario",
+      "William Birkin's mutations"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "silent-hill",
+    title: "Silent Hill",
+    category: "game",
+    year: 1999,
+    made_by: "Team Silent / Konami",
+    platform: "PlayStation",
+    kicker: "サイレントヒル",
+    mark: "SH",
+    colors: ["#6b6b66", "#141413"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/96/Silent_Hill_video_game_cover.png",
+    summary:
+      "After a car crash, Harry Mason searches the fog-bound town of Silent Hill for his daughter Cheryl, while the town keeps sliding into a nightmarish Otherworld.",
+    highlights: [
+      "Fog and darkness that hide what's coming",
+      "The radio that crackles when monsters are near",
+      "Akira Yamaoka's soundtrack",
+      "Several endings depending on what you do"
     ],
     my_take: "",
     rating: null

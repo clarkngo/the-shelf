@@ -82,7 +82,7 @@
     return `<button class="spine" data-id="${esc(i.id)}" data-caption="${esc(i.title)} · ${meta(i)}"
         style="${colorVars(i)};--w:${w}px;--tall:${tall}%" aria-label="${esc(label)}">
       <span class="spine-mark ${hasJapanese(i.mark) ? "jp" : ""}">${esc(i.mark)}</span>
-      <span class="spine-title">${esc(i.title.split(/[:(]/)[0].trim())}</span>
+      <span class="spine-title">${esc(i.spine || i.title.split(/[:(]/)[0].trim())}</span>
       <span class="spine-foot">${i.music ? "♪" : esc(String(i.year).slice(0, 4))}</span>
     </button>`;
   }
