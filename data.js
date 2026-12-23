@@ -120,6 +120,51 @@ window.FAVORITES = [
     music: { title: "Selecting Students", note: "Character select", youtube: "Wiv6V4ZCOSk" }
   },
   {
+    id: "suikoden-2",
+    title: "Suikoden II",
+    category: "game",
+    year: 1998,
+    made_by: "Konami",
+    platform: "PlayStation",
+    kicker: "幻想水滸伝II",
+    mark: "II",
+    colors: ["#3f6b3a", "#14180f"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/cc/Suikoden2_NA.jpg",
+    summary:
+      "A young soldier and his best friend Jowy are betrayed by their own Highland army, and the war that follows pulls the two friends onto opposite sides.",
+    highlights: [
+      "Recruiting all 108 Stars of Destiny",
+      "Building up your own castle headquarters",
+      "Luca Blight, one of the most frightening villains in RPGs",
+      "Six-person battles, army battles and one-on-one duels"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
+    id: "star-ocean-2",
+    title: "Star Ocean: The Second Story",
+    category: "game",
+    year: 1998,
+    made_by: "tri-Ace / Enix",
+    platform: "PlayStation",
+    kicker: "Star Ocean",
+    mark: "SO2",
+    colors: ["#2b5fa8", "#0d1226"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/7/71/Star_Ocean_Second_Story.jpg",
+    summary:
+      "Claude, the son of an Earth Federation admiral, is beamed to the planet Expel and mistaken for a legendary hero, joining Rena on a journey to find out what the mysterious Sorcery Globe has done to her world.",
+    highlights: [
+      "Choosing Claude or Rena as the lead",
+      "Private Actions that shape everyone's relationships",
+      "Real-time battles",
+      "Dozens of different endings",
+      "Motoi Sakuraba's score"
+    ],
+    my_take: "",
+    rating: null
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
