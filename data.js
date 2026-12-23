@@ -141,7 +141,8 @@ window.FAVORITES = [
       "Six-person battles, army battles and one-on-one duels"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "The Desire to Triumph", by: "Miki Higashino & Keiko Fukami", note: "Battle theme", youtube: "WhwSJS_ZjT0" }
   },
   {
     id: "star-ocean-2",
@@ -164,7 +165,8 @@ window.FAVORITES = [
       "Motoi Sakuraba's score"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Stab the Sword of Justice", by: "Motoi Sakuraba", note: "Battle theme", youtube: "icR3VBLxXWY" }
   },
   {
     id: "pokemon-yellow",
@@ -186,7 +188,8 @@ window.FAVORITES = [
       "Eight gyms and the Elite Four"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Opening", by: "Junichi Masuda", note: "Intro", youtube: "-lNtNaoFVxw" }
   },
   {
     id: "castlevania-sotn",
@@ -209,7 +212,8 @@ window.FAVORITES = [
       "Weapons, spells and familiars to collect"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Dracula's Castle", by: "Michiru Yamane", note: "Castle theme", youtube: "cyWTgLf-piE" }
   },
   {
     id: "castlevania-cotm",
@@ -231,7 +235,8 @@ window.FAVORITES = [
       "A launch game for the Game Boy Advance"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Awake", note: "Music", youtube: "bgI58RrZbt8" }
   },
   {
     id: "wario-land",
@@ -254,7 +259,8 @@ window.FAVORITES = [
       "Endings that change with how rich you finish"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Original soundtrack", note: "Soundtrack", youtube: "UPs1ei4oDSE" }
   },
   {
     id: "yoshis-island",
@@ -277,7 +283,8 @@ window.FAVORITES = [
       "Koji Kondo's music"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Flower Garden", by: "Koji Kondo", note: "First stage", youtube: "DTpksvCC-hg" }
   },
   {
     id: "balloon-fight",
@@ -299,7 +306,8 @@ window.FAVORITES = [
       "Floaty flapping controls that take practice"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Original soundtrack", by: "Hirokazu Tanaka", note: "Soundtrack", youtube: "s4K8zkm4rGg" }
   },
   {
     id: "phantasy-star-online",
@@ -321,7 +329,8 @@ window.FAVORITES = [
       "Chatting across languages with Word Select"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Pioneer 2", note: "HQ theme", youtube: "n8Q_m_H9hWk" }
   },
   {
     id: "sonic-adventure-2",
@@ -343,7 +352,8 @@ window.FAVORITES = [
       "Hero and Dark stories that tell both sides"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Escape from the City", by: "Ted Poley & Tony Harnell", note: "First stage", youtube: "Mn0AT9ZNBa8" }
   },
   {
     id: "marvel-vs-capcom",
@@ -366,7 +376,8 @@ window.FAVORITES = [
       "Onslaught, the screen-filling final boss"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Player Select", note: "Character select", youtube: "-IoMbRuszEg" }
   },
   {
     id: "pocket-fighter",
@@ -388,7 +399,8 @@ window.FAVORITES = [
       "Cameos from all over Capcom's games"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Player Select", note: "Character select", youtube: "CJepKAvoPrI" }
   },
   {
     id: "resident-evil-2",
@@ -410,7 +422,8 @@ window.FAVORITES = [
       "William Birkin's mutations"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Secure Place", note: "Save room theme", youtube: "53aDI5K49F4" }
   },
   {
     id: "silent-hill",
@@ -432,7 +445,8 @@ window.FAVORITES = [
       "Several endings depending on what you do"
     ],
     my_take: "",
-    rating: null
+    rating: null,
+    music: { title: "Silent Hill", by: "Akira Yamaoka", note: "Main theme", youtube: "mdqNshgDwtQ" }
   },
   {
     id: "rurouni-kenshin",
