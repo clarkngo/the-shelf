@@ -1034,5 +1034,51 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "Go Go Power Rangers", by: "Ron Wasserman", note: "Theme song", youtube: "nHalaFUqnTI" }
+  },
+  {
+    id: "freaky-friday",
+    title: "Freaky Friday",
+    category: "movie",
+    year: 2003,
+    made_by: "Walt Disney Pictures, directed by Mark Waters",
+    platform: "Film",
+    kicker: "Freaky Friday",
+    mark: "FF",
+    colors: ["#e0457b", "#1c1230"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/98/Freaky_Friday_%282003_film%29.png",
+    summary:
+      "Overworked therapist Tess Coleman and her rebellious teenage daughter Anna wake up in each other's bodies after a fortune-cookie curse, days before Tess's wedding.",
+    highlights: [
+      "Jamie Lee Curtis playing a teenager stuck in her mom's body",
+      "Lindsay Lohan as Anna",
+      "Anna's band Pink Slip and the big gig",
+      "Chad Michael Murray as Jake"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Ultimate", by: "Lindsay Lohan", note: "Soundtrack", youtube: "VCq15AK0_rg" }
+  },
+  {
+    id: "click",
+    title: "Click",
+    category: "movie",
+    year: 2006,
+    made_by: "Columbia Pictures and Happy Madison, directed by Frank Coraci",
+    platform: "Film",
+    kicker: "Adam Sandler",
+    mark: "C",
+    colors: ["#2b6fd1", "#0f1524"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/bd/Click_film.jpg",
+    summary:
+      "Overworked architect Michael Newman gets a universal remote that lets him pause, mute and fast-forward his own life, until it starts skipping ahead on its own.",
+    highlights: [
+      "Adam Sandler as Michael",
+      "Christopher Walken as Morty, the strange inventor",
+      "Henry Winkler as Michael's dad",
+      "A comedy that turns into a story about family"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "The Hospital", by: "Rupert Gregson-Williams", note: "Score", youtube: "-vhibYrSI-I" }
   }
 ];
