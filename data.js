@@ -449,6 +449,75 @@ window.FAVORITES = [
     music: { title: "Silent Hill", by: "Akira Yamaoka", note: "Main theme", youtube: "mdqNshgDwtQ" }
   },
   {
+    id: "mega-man-x",
+    title: "Mega Man X",
+    category: "game",
+    year: 1993,
+    made_by: "Capcom",
+    platform: "Super Nintendo",
+    kicker: "ロックマンX",
+    mark: "X",
+    colors: ["#2f6fe0", "#0e1630"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/f/f1/Mega_Man_X_Coverart.png",
+    summary:
+      "A century after the original Mega Man, the android X and his partner Zero fight Sigma, a commander whose Mavericks have turned against humanity.",
+    highlights: [
+      "The opening highway stage and the fight with Vile",
+      "Dashing and wall-jumping",
+      "Armor upgrades hidden in capsules across the stages",
+      "Picking the order of eight Maverick bosses"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Central Highway", note: "Opening stage", youtube: "8F2jf0NRl2Y" }
+  },
+  {
+    id: "mega-man-x4",
+    title: "Mega Man X4",
+    category: "game",
+    year: 1997,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "ロックマンX4",
+    mark: "X4",
+    colors: ["#3d7bd9", "#2a0f14"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/bf/Mega_Man_X4_PSX.jpg",
+    summary:
+      "The Maverick Hunters clash with the Repliforce army after a floating city is destroyed, and the story can be played from X's or Zero's side.",
+    highlights: [
+      "Playing as Zero with his saber for the first time",
+      "Anime cutscenes",
+      "Zero and Iris's story",
+      "The Sky Lagoon opening stage"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Intro Stage (X)", by: "Toshihiko Horiyama", note: "Opening stage", youtube: "vblaTqrLEdI" }
+  },
+  {
+    id: "mega-man-x5",
+    title: "Mega Man X5",
+    category: "game",
+    year: 2000,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "ロックマンX5",
+    mark: "X5",
+    colors: ["#c23a3a", "#101a33"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/8/8d/Mmx5box.jpg",
+    summary:
+      "Sigma spreads a virus and sends the space colony Eurasia falling toward Earth, giving X and Zero a few hours to stop the crash.",
+    highlights: [
+      "A countdown to the colony crash",
+      "Choosing X or Zero at the start",
+      "The showdown between X and Zero",
+      "Endings that change with how the crisis goes"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "X vs Zero", note: "Boss theme", youtube: "C3qYAvmiKRs" }
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
