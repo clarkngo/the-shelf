@@ -1520,5 +1520,75 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "I'll Be There for You", by: "The Rembrandts", note: "Theme song", youtube: "S8PNXgLhkT0" }
+  },
+  {
+    id: "the-jetsons",
+    title: "The Jetsons",
+    category: "tv",
+    year: "1962–1987",
+    made_by: "Hanna-Barbera, created by William Hanna and Joseph Barbera",
+    platform: "Animated TV",
+    kicker: "Hanna-Barbera",
+    mark: "J",
+    colors: ["#3aa6c9", "#142033"],
+    cover: "https://upload.wikimedia.org/wikipedia/commons/8/8f/The_Jetsons_%28television_series_logo%29.svg",
+    summary:
+      "George Jetson commutes by flying car to his job at Spacely Space Sprockets, and comes home to his family in a sky-high apartment full of push-button gadgets.",
+    highlights: [
+      "Rosie the robot maid",
+      "Astro the dog",
+      "\"Jane, stop this crazy thing!\"",
+      "Mr. Spacely firing George"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "The Jetsons Theme", by: "Hoyt Curtin", note: "Theme song", youtube: "tTq6Tofmo7E" }
+  },
+  {
+    id: "samurai-jack",
+    title: "Samurai Jack",
+    category: "tv",
+    year: "2001–2017",
+    made_by: "Created by Genndy Tartakovsky",
+    platform: "Cartoon Network",
+    kicker: "Genndy Tartakovsky",
+    mark: "SJ",
+    colors: ["#c8432f", "#14100e"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/e/e9/Samurai_Jack_Season_5_DVD.jpeg",
+    summary:
+      "Just before defeating the demon Aku, a samurai is flung into a dystopian future ruled by Aku, and searches for a way back to the past to undo it.",
+    highlights: [
+      "Long stretches told with almost no dialogue",
+      "Aku, voiced by Mako",
+      "The Scotsman",
+      "The darker fifth season in 2017"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Samurai Jack Intro", note: "Opening narrated by Aku", youtube: "r6faEhaYHLY" }
+  },
+  {
+    id: "courage-the-cowardly-dog",
+    title: "Courage the Cowardly Dog",
+    spine: "Courage",
+    category: "tv",
+    year: "1999–2002",
+    made_by: "Created by John R. Dilworth",
+    platform: "Cartoon Network",
+    kicker: "Nowhere, Kansas",
+    mark: "C",
+    colors: ["#c25aa0", "#1d1426"],
+    cover: "https://upload.wikimedia.org/wikipedia/commons/1/13/Courage_The_Cowardly_Dog_logo.png",
+    summary:
+      "Courage, a timid pink dog, lives with elderly couple Muriel and Eustace in the middle of Nowhere, and has to save them from the monsters and curses that keep showing up at the farmhouse.",
+    highlights: [
+      "\"The things I do for love\"",
+      "Eustace's \"Stupid dog!\"",
+      "The sarcastic Computer",
+      "Unsettling villains like King Ramses and Katz"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Courage the Cowardly Dog Intro", note: "Opening", youtube: "zxz5_OlpbUI" }
   }
 ];
