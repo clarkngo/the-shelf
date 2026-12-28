@@ -751,6 +751,52 @@ window.FAVORITES = [
     music: { title: "Antipyretic", by: "Hitoshi Sakimoto", note: "Battle theme", youtube: "pZXW8haxNoM" }
   },
   {
+    id: "final-fantasy-8",
+    title: "Final Fantasy VIII",
+    category: "game",
+    year: 1999,
+    made_by: "Square, directed by Yoshinori Kitase",
+    platform: "PlayStation",
+    kicker: "ファイナルファンタジーVIII",
+    mark: "VIII",
+    colors: ["#3c5a8a", "#140f1c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/5/5d/Final_Fantasy_8_ntsc-front.jpg",
+    summary:
+      "Squall Leonhart, a cadet at the mercenary academy Balamb Garden, is drawn into a war against the sorceress Edea, while falling for the resistance fighter Rinoa.",
+    highlights: [
+      "Squall and Rinoa's love story",
+      "Junctioning magic and Guardian Forces to your stats",
+      "The card game Triple Triad",
+      "Laguna's dream sequences"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Eyes on Me", by: "Faye Wong, music by Nobuo Uematsu", note: "Theme song", youtube: "KDGMU6sdVBE" }
+  },
+  {
+    id: "final-fantasy-6",
+    title: "Final Fantasy VI",
+    category: "game",
+    year: 1994,
+    made_by: "Square",
+    platform: "Super Nintendo",
+    kicker: "ファイナルファンタジーVI",
+    mark: "VI",
+    colors: ["#8a2f3a", "#16131f"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg",
+    summary:
+      "Terra, a young woman born with the power of magic, escapes the Gestahlian Empire and joins the Returners, a rebellion trying to stop the Empire and the jester Kefka. It first came out in North America as Final Fantasy III.",
+    highlights: [
+      "A large cast where everyone gets a turn as the lead",
+      "Kefka, one of the great RPG villains",
+      "The opera scene with Celes",
+      "The World of Ruin in the second half"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Terra's Theme", by: "Nobuo Uematsu", note: "Overworld theme", youtube: "PiI7rDqv9FQ" }
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
