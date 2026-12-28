@@ -658,6 +658,52 @@ window.FAVORITES = [
     music: { title: "Rim Elm", by: "Michiru Ōshima", note: "Hometown theme", youtube: "nQ74nG-SWqc" }
   },
   {
+    id: "chrono-trigger",
+    title: "Chrono Trigger",
+    category: "game",
+    year: 1995,
+    made_by: "Square",
+    platform: "Super Nintendo",
+    kicker: "クロノ・トリガー",
+    mark: "CT",
+    colors: ["#2f5fc4", "#2a1408"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/a/a7/Chrono_Trigger.jpg",
+    summary:
+      "A science-fair teleporter sends Crono and his friends through time, where they learn the world will be destroyed in 1999 by Lavos and set out to change history.",
+    highlights: [
+      "Traveling between prehistory, the Middle Ages and the far future",
+      "Combo Techs that join two or three characters' attacks",
+      "Akira Toriyama's character designs",
+      "Many endings, and New Game+"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Chrono Trigger", by: "Yasunori Mitsuda", note: "Main theme", youtube: "-1LDIPBWjtU" }
+  },
+  {
+    id: "chrono-cross",
+    title: "Chrono Cross",
+    category: "game",
+    year: 1999,
+    made_by: "Square, directed by Masato Kato",
+    platform: "PlayStation",
+    kicker: "クロノ・クロス",
+    mark: "CC",
+    colors: ["#2a9aa8", "#2b0f24"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg",
+    summary:
+      "Serge, a teenager from the island of El Nido, slips into a parallel world where he drowned ten years earlier, and is drawn into a mystery tied to the events of Chrono Trigger.",
+    highlights: [
+      "Moving between two parallel worlds",
+      "More than 40 recruitable characters",
+      "Kid and the Frozen Flame",
+      "Yasunori Mitsuda's soundtrack"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Scars of Time", by: "Yasunori Mitsuda", note: "Opening theme", youtube: "40BZyMdDG4s" }
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
