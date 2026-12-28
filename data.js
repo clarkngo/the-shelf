@@ -1474,5 +1474,51 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "Main Title", by: "Ramin Djawadi", note: "Opening credits", youtube: "s7L2PVdrb_8" }
+  },
+  {
+    id: "the-office",
+    title: "The Office",
+    category: "tv",
+    year: "2005–2013",
+    made_by: "Developed by Greg Daniels, from the British series by Ricky Gervais and Stephen Merchant",
+    platform: "NBC",
+    kicker: "Dunder Mifflin",
+    mark: "TO",
+    colors: ["#5a6f86", "#15181c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/b/b6/TheOfficeUSSeason1Cover.jpg",
+    summary:
+      "A documentary crew follows the employees of the Dunder Mifflin paper company's Scranton branch and their well-meaning but clueless regional manager, Michael Scott.",
+    highlights: [
+      "Steve Carell as Michael Scott",
+      "Jim's pranks on Dwight",
+      "Jim and Pam's slow-burn romance",
+      "Looks to the camera"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "The Office Theme", by: "Jay Ferguson", note: "Theme song", youtube: "0T-if-Vj2Xs" }
+  },
+  {
+    id: "friends",
+    title: "Friends",
+    category: "tv",
+    year: "1994–2004",
+    made_by: "Created by David Crane and Marta Kauffman",
+    platform: "NBC",
+    kicker: "Central Perk",
+    mark: "F",
+    colors: ["#7a4a8a", "#1a1420"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/1/1c/Friends_Season_1_DVD.jpg",
+    summary:
+      "Six friends in their twenties, Rachel, Monica, Phoebe, Joey, Chandler and Ross, navigate work, dating and life in Manhattan, mostly from the couch at Central Perk.",
+    highlights: [
+      "Ross and Rachel",
+      "Joey and Chandler as roommates",
+      "Phoebe's songs, like \"Smelly Cat\"",
+      "The orange couch at Central Perk"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "I'll Be There for You", by: "The Rembrandts", note: "Theme song", youtube: "S8PNXgLhkT0" }
   }
 ];
