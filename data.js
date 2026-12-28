@@ -704,6 +704,53 @@ window.FAVORITES = [
     music: { title: "Scars of Time", by: "Yasunori Mitsuda", note: "Opening theme", youtube: "40BZyMdDG4s" }
   },
   {
+    id: "final-fantasy-9",
+    title: "Final Fantasy IX",
+    category: "game",
+    year: 2000,
+    made_by: "Square",
+    platform: "PlayStation",
+    kicker: "ファイナルファンタジーIX",
+    mark: "IX",
+    colors: ["#c9a24a", "#1b2140"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/5/51/Ffixbox.jpg",
+    summary:
+      "Zidane, a thief in a theater troupe, sets out to kidnap Princess Garnet of Alexandria, only to find she wants to escape, and the two are pulled into a war across the Mist Continent.",
+    highlights: [
+      "Vivi the black mage and his questions about being alive",
+      "A return to the series' medieval fantasy roots",
+      "Active Time Events showing what others are doing",
+      "Tetra Master and the Chocobo Hot and Cold side games"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Melodies of Life", by: "Emiko Shiratori, music by Nobuo Uematsu", note: "Theme song", youtube: "DW4C4RVmN9s" }
+  },
+  {
+    id: "final-fantasy-tactics",
+    title: "Final Fantasy Tactics",
+    spine: "FF Tactics",
+    category: "game",
+    year: 1997,
+    made_by: "Square, directed by Yasumi Matsuno",
+    platform: "PlayStation",
+    kicker: "ファイナルファンタジータクティクス",
+    mark: "FFT",
+    colors: ["#9a7b4f", "#24140e"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/4/4b/Fftbox.jpg",
+    summary:
+      "During a war of succession in the kingdom of Ivalice, young noble Ramza Beoulve uncovers a conspiracy between the nobility and the church, and history forgets him for fighting it.",
+    highlights: [
+      "Grid-based tactical battles on isometric maps",
+      "The job system, mixing abilities from different classes",
+      "Ramza and Delita's friendship turned rivalry",
+      "Hitoshi Sakimoto and Masaharu Iwata's soundtrack"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Antipyretic", by: "Hitoshi Sakimoto", note: "Battle theme", youtube: "pZXW8haxNoM" }
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
