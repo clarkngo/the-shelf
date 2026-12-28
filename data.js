@@ -518,6 +518,146 @@ window.FAVORITES = [
     music: { title: "X vs Zero", note: "Boss theme", youtube: "C3qYAvmiKRs" }
   },
   {
+    id: "mega-man-legends",
+    title: "Mega Man Legends",
+    category: "game",
+    year: 1997,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "ロックマンDASH",
+    mark: "MML",
+    colors: ["#3a8fd6", "#1e2b1a"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/3/3d/MMLegendsBox.jpg",
+    summary:
+      "Digger Mega Man Volnutt and his friends crash-land on Kattelox Island, where they explore underground ruins while the Bonne family of sky pirates hunts the same treasure.",
+    highlights: [
+      "Mega Man in full 3D for the first time",
+      "Exploring the ruins under Kattelox Island",
+      "Tron Bonne and her Servbots",
+      "Building new weapons with Roll"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Apple Market", by: "Makoto Tomozawa", note: "Town theme", youtube: "8ldcIXS-MHo" }
+  },
+  {
+    id: "mega-man-legends-2",
+    title: "Mega Man Legends 2",
+    spine: "MM Legends 2",
+    category: "game",
+    year: 2000,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "ロックマンDASH2",
+    mark: "ML2",
+    colors: ["#2f7fc9", "#2a1a10"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/d/d9/MMLegends2Box.jpg",
+    summary:
+      "Mega Man Volnutt sets out on Roll's grandfather's airship to find the Mother Lode, a legendary treasure everyone in the world is chasing.",
+    highlights: [
+      "Flying to new islands on the Sulphur-Bottom airship",
+      "Searching for Roll's missing parents",
+      "The Bonnes back as rivals and reluctant allies",
+      "Bigger ruins and tougher Reaverbots"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Title Theme", by: "Makoto Tomozawa", note: "Title screen", youtube: "tqx5JVJ5J7M" }
+  },
+  {
+    id: "tron-bonne",
+    title: "The Misadventures of Tron Bonne",
+    spine: "Tron Bonne",
+    category: "game",
+    year: 1999,
+    made_by: "Capcom",
+    platform: "PlayStation",
+    kicker: "トロンにコブン",
+    mark: "TB",
+    colors: ["#e0569a", "#2b1d14"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/c/c3/Misadvbox.jpg",
+    summary:
+      "Before Mega Man Legends 2, Tron Bonne leads her Servbots on heists and puzzle jobs to pay off her family's debt and rescue her brother Teisel.",
+    highlights: [
+      "Tron Bonne as the star",
+      "Ordering around 40 Servbots, each with its own name",
+      "Robbing banks and towns in her Gustaff mech",
+      "Training and punishing Servbots between missions"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Tron's Room", by: "Toshihiko Horiyama", note: "Home base theme", youtube: "O_RR36j-0fI" }
+  },
+  {
+    id: "super-mario-rpg",
+    title: "Super Mario RPG: Legend of the Seven Stars",
+    category: "game",
+    year: 1996,
+    made_by: "Square / Nintendo",
+    platform: "Super Nintendo",
+    kicker: "スーパーマリオRPG",
+    mark: "RPG",
+    colors: ["#d8392b", "#1d2a5c"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/8/89/SuperMarioRPGSNESCoverArtUS.jpg",
+    summary:
+      "When a giant sword crashes into Bowser's Keep, Mario teams up with Mallow, Geno, Peach and even Bowser to recover the seven Star Pieces.",
+    highlights: [
+      "Timed button presses in battle",
+      "Geno and Mallow",
+      "Bowser joining the party",
+      "Yoko Shimomura's soundtrack"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Forest Maze", by: "Yoko Shimomura", note: "Dungeon theme", youtube: "vkailb3xcTI" }
+  },
+  {
+    id: "xenogears",
+    title: "Xenogears",
+    category: "game",
+    year: 1998,
+    made_by: "Square, directed by Tetsuya Takahashi",
+    platform: "PlayStation",
+    kicker: "ゼノギアス",
+    mark: "XG",
+    colors: ["#6e4a2e", "#121823"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/6/6f/Xenogears_box.jpg",
+    summary:
+      "After his village is destroyed in a mech battle, Fei Fong Wong is pulled into a war between nations, a church and a hidden ruler, and into the mystery of his own past.",
+    highlights: [
+      "Piloting giant Gears in battle",
+      "Combo-based martial arts fighting",
+      "A story about memory, faith and identity",
+      "Yasunori Mitsuda's soundtrack"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Small Two of Pieces", by: "Joanne Hogg, music by Yasunori Mitsuda", note: "Ending song", youtube: "W59lppC_kXY" }
+  },
+  {
+    id: "legend-of-legaia",
+    title: "Legend of Legaia",
+    category: "game",
+    year: 1998,
+    made_by: "Prokion / Sony Computer Entertainment",
+    platform: "PlayStation",
+    kicker: "レガイア伝説",
+    mark: "LL",
+    colors: ["#3f8f5a", "#20152e"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/3/3f/Legend_of_Legaia_cover.jpg",
+    summary:
+      "A deadly Mist has turned the world's Seru against humanity, and Vahn of Rim Elm sets out to revive the Genesis Trees that can push it back.",
+    highlights: [
+      "The Tactical Arts system of entering button combos",
+      "Learning Arts and Super Arts",
+      "Absorbing Seru to cast magic",
+      "Fishing and the Muscle Dome"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Rim Elm", by: "Michiru Ōshima", note: "Hometown theme", youtube: "nQ74nG-SWqc" }
+  },
+  {
     id: "rurouni-kenshin",
     title: "Rurouni Kenshin",
     category: "anime",
