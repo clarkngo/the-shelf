@@ -1428,5 +1428,51 @@ window.FAVORITES = [
     my_take: "",
     rating: null,
     music: { title: "The Hospital", by: "Rupert Gregson-Williams", note: "Score", youtube: "-vhibYrSI-I" }
+  },
+  {
+    id: "breaking-bad",
+    title: "Breaking Bad",
+    category: "tv",
+    year: "2008–2013",
+    made_by: "Created by Vince Gilligan",
+    platform: "AMC",
+    kicker: "Vince Gilligan",
+    mark: "BrBa",
+    colors: ["#3f8a3a", "#13180f"],
+    cover: "https://upload.wikimedia.org/wikipedia/en/6/61/BreakingBadS1DVD.jpg",
+    summary:
+      "Walter White, a high-school chemistry teacher with terminal cancer, starts cooking meth with his former student Jesse Pinkman to provide for his family, and slowly becomes the drug lord Heisenberg.",
+    highlights: [
+      "Bryan Cranston as Walter White",
+      "Aaron Paul as Jesse Pinkman",
+      "Gus Fring and Los Pollos Hermanos",
+      "Hank's hunt for Heisenberg"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Main Title Theme", by: "Dave Porter", note: "Theme song", youtube: "ilfYnhXD-bE" }
+  },
+  {
+    id: "game-of-thrones",
+    title: "Game of Thrones",
+    category: "tv",
+    year: "2011–2019",
+    made_by: "David Benioff and D. B. Weiss, from George R. R. Martin's novels",
+    platform: "HBO",
+    kicker: "A Song of Ice and Fire",
+    mark: "GoT",
+    colors: ["#8a6a2e", "#101216"],
+    cover: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Game_of_thrones_HBO_logo.png",
+    summary:
+      "Noble houses fight for the Iron Throne of the Seven Kingdoms, while in the far north an ancient threat rises beyond the Wall and in the east Daenerys Targaryen raises dragons.",
+    highlights: [
+      "The Starks, Lannisters and Targaryens",
+      "Tyrion Lannister",
+      "Daenerys and her dragons",
+      "The Night's Watch and the White Walkers"
+    ],
+    my_take: "",
+    rating: null,
+    music: { title: "Main Title", by: "Ramin Djawadi", note: "Opening credits", youtube: "s7L2PVdrb_8" }
   }
 ];
